@@ -1,8 +1,8 @@
 # Tiny Harvest: Simon Grimm vibe coded a cozy farming game that earned $43,834
 
 [![make.fun · boost-x-daily-20261219-2000](https://make.fun/badge/boost-x-daily-20261219-2000.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
-[![rank](https://make.fun/badge/boost-x-daily-20261219-2000/rank.svg?repo=marwan453/makefun-x-boost-16)](https://make.fun/bounty/boost-x-daily-20261219-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
-[![reward](https://make.fun/badge/boost-x-daily-20261219-2000/reward.svg?repo=marwan453/makefun-x-boost-16)](https://make.fun/bounty/boost-x-daily-20261219-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261219-2000/marwan453/makefun-x-boost-16/rank.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261219-2000/marwan453/makefun-x-boost-16/reward.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
 
 Entry untuk bounty Make.fun X-boost **boost-x-daily-20261219-2000**:
 https://make.fun/bounty/boost-x-daily-20261219-2000
